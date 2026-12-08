@@ -45,10 +45,10 @@ PocketRisu Untracked 基于 PocketRisu，已移除赞助按钮、链接、赞助
 [Releases](https://github.com/rainbuilt/PocketRisu-untracked/releases) · [Container](https://github.com/rainbuilt/PocketRisu-untracked/pkgs/container/pocketrisu-untracked)
 
 ```sh
-podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.17.2
+podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.18.0
 podman run -d --name pocketrisu-untracked --restart=unless-stopped \
   -p 6001:6001 -v pocketrisu-save:/app/save \
-  ghcr.io/rainbuilt/pocketrisu-untracked:v1.17.2
+  ghcr.io/rainbuilt/pocketrisu-untracked:v1.18.0
 ```
 
 `http://YOUR_MINIPC_IP:6001` · `linux/amd64`, `linux/arm64`
