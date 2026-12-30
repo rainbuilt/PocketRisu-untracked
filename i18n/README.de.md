@@ -45,10 +45,10 @@ PocketRisu Untracked basiert auf PocketRisu. Spenden-Buttons, Links, Unterstütz
 [Releases](https://github.com/rainbuilt/PocketRisu-untracked/releases) · [Container](https://github.com/rainbuilt/PocketRisu-untracked/pkgs/container/pocketrisu-untracked)
 
 ```sh
-podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.19.0
+podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.20.1
 podman run -d --name pocketrisu-untracked --restart=unless-stopped \
   -p 6001:6001 -v pocketrisu-save:/app/save \
-  ghcr.io/rainbuilt/pocketrisu-untracked:v1.19.0
+  ghcr.io/rainbuilt/pocketrisu-untracked:v1.20.1
 ```
 
 `http://YOUR_MINIPC_IP:6001` · `linux/amd64`, `linux/arm64`
@@ -78,7 +78,7 @@ Für die Migration von einer bestehenden RisuAI-Installation siehe den [Migratio
 - **Mehrere KI-Anbieter**: OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama und mehr
 - **Mehrgerätezugriff**: Einen Server betreiben und von PC, Tablet und Smartphone über einen Webbrowser zugreifen
 - **Serverseitige Generierung**: Der Server generiert weiter, auch wenn der Bildschirm ausgeht oder die Verbindung abbricht — nach dem erneuten Verbinden wird die fertige Antwort automatisch wiederhergestellt
-- **Vereinheitlichte Datenspeicherung**: Alle Daten (Charaktere, Chats, Einstellungen, Inlay-Bilder) werden in einer einzigen SQLite-Datenbank auf Ihrem Server gespeichert (keine externe Cloud-Abhängigkeit)
+- **Lokale Speicherung** — Charaktere, Chats und Einstellungen liegen in SQLite, Inlay-Bilder im Ordner `save/inlays/`. Für eine manuelle Dateisicherung den Server stoppen und den gesamten Ordner `save/` kopieren.
 - **Einfaches serverseitiges Backup**: Der Server verwaltet Backup und Wiederherstellung direkt; lokaler `.bin`-Backup-Export und -Import werden ebenfalls unterstützt
 - **Leistungsstarkes Dashboard**: Festplattennutzung (pro Charakter / pro Modul), wiederherstellbarer Snapshot-Speicher, SQLite-Optimierung und mehr — alles in einem Bildschirm
 - **Lorebook & Langzeitgedächtnis**: World Info / Memory Book, HypaMemoryV3 und andere Kontext-Erhaltungsfunktionen

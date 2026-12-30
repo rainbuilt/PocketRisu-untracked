@@ -43,10 +43,10 @@ PocketRisu Untracked is based on PocketRisu. Sponsorship buttons, links, support
 [Releases](https://github.com/rainbuilt/PocketRisu-untracked/releases) · [Container](https://github.com/rainbuilt/PocketRisu-untracked/pkgs/container/pocketrisu-untracked)
 
 ```sh
-podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.19.0
+podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.20.1
 podman run -d --name pocketrisu-untracked --restart=unless-stopped \
   -p 6001:6001 -v pocketrisu-save:/app/save \
-  ghcr.io/rainbuilt/pocketrisu-untracked:v1.19.0
+  ghcr.io/rainbuilt/pocketrisu-untracked:v1.20.1
 ```
 
 `http://YOUR_MINIPC_IP:6001` · `linux/amd64`, `linux/arm64`
@@ -78,7 +78,7 @@ For migration from an existing RisuAI installation, see the [migration guide](do
 - **Multiple AI providers**: OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama, and more
 - **Multi-device access**: Run one server, access from PC, tablet, and smartphone through a web browser
 - **Server-side generation**: The server keeps generating even if your screen locks or the connection drops — reconnect and the completed response is restored automatically
-- **Unified data storage**: All data (characters, chats, settings, inlay images) stored in a single SQLite database on your server (no external cloud dependency)
+- **Local storage** — Characters, chats, and settings are stored in SQLite. Inlay images are stored in `save/inlays/`. To back up the files, stop the server and copy the entire `save/` folder.
 - **Easy server-side backup**: The server handles backup and restore directly; local `.bin` backup export and import also supported
 - **Powerful dashboard**: Disk usage (per character / per module), reclaimable snapshot space, SQLite optimization, and more — all in one screen
 - **Lorebook & long-term memory**: World info / memory book, HypaMemoryV3, and other context retention features

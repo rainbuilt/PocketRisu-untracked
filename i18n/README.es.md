@@ -45,10 +45,10 @@ PocketRisu Untracked se basa en PocketRisu. Se eliminaron los botones y enlaces 
 [Releases](https://github.com/rainbuilt/PocketRisu-untracked/releases) · [Container](https://github.com/rainbuilt/PocketRisu-untracked/pkgs/container/pocketrisu-untracked)
 
 ```sh
-podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.19.0
+podman pull ghcr.io/rainbuilt/pocketrisu-untracked:v1.20.1
 podman run -d --name pocketrisu-untracked --restart=unless-stopped \
   -p 6001:6001 -v pocketrisu-save:/app/save \
-  ghcr.io/rainbuilt/pocketrisu-untracked:v1.19.0
+  ghcr.io/rainbuilt/pocketrisu-untracked:v1.20.1
 ```
 
 `http://YOUR_MINIPC_IP:6001` · `linux/amd64`, `linux/arm64`
@@ -78,7 +78,7 @@ Para migrar desde una instalación existente de RisuAI, consulta la [guía de mi
 - **Múltiples proveedores de IA**: OpenAI, Claude, Gemini, DeepInfra, OpenRouter, Ollama y más
 - **Acceso multidispositivo**: Ejecuta un servidor y accede desde PC, tablet y smartphone a través de un navegador web
 - **Generación en el servidor**: El servidor sigue generando aunque la pantalla se apague o se pierda la conexión; al reconectarte, la respuesta completada se restaura automáticamente
-- **Almacenamiento unificado de datos**: Todos los datos (personajes, chats, ajustes, imágenes inlay) se guardan en una única base de datos SQLite en tu servidor (sin dependencias de la nube externa)
+- **Almacenamiento local** — Los personajes, los chats y los ajustes se guardan en SQLite. Las imágenes incrustadas se guardan en `save/inlays/`. Para hacer una copia manual de los archivos, detén el servidor y copia la carpeta `save/` completa.
 - **Copia de seguridad fácil desde el servidor**: El servidor gestiona directamente la copia de seguridad y restauración; también se admite la exportación e importación de copias locales `.bin`
 - **Panel potente**: Uso del disco (por personaje / por módulo), espacio de snapshot recuperable, optimización de SQLite y más — todo en una pantalla
 - **Lorebook y memoria a largo plazo**: World info / memory book, HypaMemoryV3 y otras funciones de retención de contexto
