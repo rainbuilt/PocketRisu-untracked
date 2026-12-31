@@ -3,9 +3,8 @@
     import Hub from "./Realm/RealmMain.svelte";
     import { OpenRealmStore, RealmInitialOpenChar, openCharacterManager } from "src/ts/stores.svelte";
     import { dbTransferSizeStore, transferSizeWarningDismissed } from "src/ts/transferSize";
-    import { ArrowLeft, ChevronDown, MailIcon, SendIcon, TriangleAlertIcon, UsersIcon, XIcon } from "@lucide/svelte";
-    import GithubIcon from "./GithubIcon.svelte";
-    import { getVersionString, openURL } from "src/ts/globalApi.svelte";
+    import { ArrowLeft, ChevronDown, TriangleAlertIcon, XIcon } from "@lucide/svelte";
+    import { getVersionString } from "src/ts/globalApi.svelte";
     import { language } from "src/lang";
     import { getRisuHub, type hubType } from "src/ts/characterCards";
     import RisuHubIcon from "./Realm/RealmHubIcon.svelte";
@@ -65,9 +64,6 @@
     }
 
     const fmtMB = (n: number) => `${Math.round(n / 1024 / 1024)} MB`;
-
-    const relatedLinkIconClass =
-      "h-40 w-40 md:h-44 md:w-44 origin-right -rotate-12 opacity-[0.12] transition-all duration-500 group-hover:scale-105 group-hover:opacity-[0.22]";
 </script>
 <div class="h-full w-full flex flex-col overflow-y-auto items-center">
     {#if !$OpenRealmStore}
@@ -193,65 +189,6 @@
           {/if}
         {/if}
       </div>
-      <div class="mt-4 mb-4 w-full border-t border-t-selected"></div>
-      <h1 class="text-2xl font-bold mb-4">
-        Related Links
-      </h1>
-        <div class="grid w-full grid-cols-1 gap-4 p-2 md:grid-cols-2">
-          <button class="group relative flex min-h-35 flex-col justify-center overflow-hidden rounded-2xl border border-borderc/10 bg-darkbg p-6 text-left transition-all duration-300 hover:-translate-y-1 hover:border-borderc/30 hover:bg-selected/50 hover:shadow-xl hover:shadow-darkbg/50" onclick={() => {
-            openURL("https://github.com/PocketRisu/PocketRisu")
-          }}>
-            <div class="relative z-10 w-[68%] sm:w-[70%]">
-              <h2 class="text-2xl font-bold tracking-tight text-textcolor">{language.relatedGithub}</h2>
-              <span class="mt-2 block text-base leading-relaxed text-textcolor2">
-                {language.relatedGithubDesc}
-              </span>
-            </div>
-            <div aria-hidden="true" class="pointer-events-none absolute -right-12 top-1/2 -translate-y-1/2 text-textcolor">
-              <GithubIcon class={relatedLinkIconClass} />
-            </div>
-          </button>
-          <button class="group relative flex min-h-35 flex-col justify-center overflow-hidden rounded-2xl border border-borderc/10 bg-darkbg p-6 text-left transition-all duration-300 hover:-translate-y-1 hover:border-borderc/30 hover:bg-selected/50 hover:shadow-xl hover:shadow-darkbg/50" onclick={() => {
-            openURL("https://forms.gle/5ms5XntMrfaxmHTSA")
-          }}>
-            <div class="relative z-10 w-[68%] sm:w-[70%]">
-              <h2 class="text-2xl font-bold tracking-tight text-textcolor">{language.relatedFeedbackForm}</h2>
-              <span class="mt-2 block text-base leading-relaxed text-textcolor2">
-                {language.relatedFeedbackFormDesc}
-              </span>
-            </div>
-            <div aria-hidden="true" class="pointer-events-none absolute -right-12 top-1/2 -translate-y-1/2 text-textcolor">
-              <SendIcon class={relatedLinkIconClass} strokeWidth={1} />
-            </div>
-          </button>
-          <button class="group relative flex min-h-35 flex-col justify-center overflow-hidden rounded-2xl border border-borderc/10 bg-darkbg p-6 text-left transition-all duration-300 hover:-translate-y-1 hover:border-borderc/30 hover:bg-selected/50 hover:shadow-xl hover:shadow-darkbg/50" onclick={() => {
-            openURL("mailto:contact@pocketrisu.com")
-          }}>
-            <div class="relative z-10 w-[68%] sm:w-[70%]">
-              <h2 class="text-2xl font-bold tracking-tight text-textcolor">{language.relatedContactEmail}</h2>
-              <span class="mt-2 block text-base leading-relaxed text-textcolor2">
-                {language.relatedContactEmailDesc}
-              </span>
-            </div>
-            <div aria-hidden="true" class="pointer-events-none absolute -right-12 top-1/2 -translate-y-1/2 text-textcolor">
-              <MailIcon class={relatedLinkIconClass} strokeWidth={1} />
-            </div>
-          </button>
-          <button class="group relative flex min-h-35 flex-col justify-center overflow-hidden rounded-2xl border border-borderc/10 bg-darkbg p-6 text-left transition-all duration-300 hover:-translate-y-1 hover:border-borderc/30 hover:bg-selected/50 hover:shadow-xl hover:shadow-darkbg/50" onclick={() => {
-            openURL("https://arca.live/b/characterai")
-          }}>
-            <div class="relative z-10 w-[68%] sm:w-[70%]">
-              <h2 class="text-2xl font-bold tracking-tight text-textcolor">{language.relatedArcaLive}</h2>
-              <span class="mt-2 block text-base leading-relaxed text-textcolor2">
-                {language.relatedArcaLiveDesc}
-              </span>
-            </div>
-            <div aria-hidden="true" class="pointer-events-none absolute -right-12 top-1/2 -translate-y-1/2 text-textcolor">
-              <UsersIcon class={relatedLinkIconClass} strokeWidth={1} />
-            </div>
-          </button>
-        </div>
-
       {:else}
         <div class="flex items-center mt-4">
           <button class="mr-2 text-textcolor2 hover:text-primary" onclick={() => ($OpenRealmStore = false)}>

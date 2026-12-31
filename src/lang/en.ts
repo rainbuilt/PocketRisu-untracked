@@ -2534,15 +2534,6 @@ export const languageEnglish = {
     backupSettingsOnlyWithoutModuleAssets: (size: string) => `Settings only (${size})`,
     backupSettingsOnlyModuleAssetsSkipped: "Settings backup saved.\n\n**Module assets were not included.** The restored instance will show your modules and their settings, but their images will be blank. Re-download those modules there to fill them back in.",
 
-    relatedGithub: "GitHub",
-    relatedGithubDesc: "Star this project to show your support.",
-    relatedFeedbackForm: "Feedback Form",
-    relatedFeedbackFormDesc: "Submit issues or share suggestions.",
-    relatedContactEmail: "Contact",
-    relatedContactEmailDesc: "Send a direct email to the developer.",
-    relatedArcaLive: "ArcaLive Channel",
-    relatedArcaLiveDesc: "Discuss with other users in the AI chat channel.",
-
     selectBotHint: "Select a bot to start chatting",
     recentChatsTitle: "Recent Chats",
     noRecentChatsDesc: "No conversations yet",

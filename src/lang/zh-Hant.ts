@@ -2447,16 +2447,6 @@ export const languageChineseTraditional = {
     "backupSettingsOnlyWithoutModuleAssets": (size: string) => `僅設定（${size}）`,
     "backupSettingsOnlyModuleAssetsSkipped": "已儲存設定備份。\n\n**未包含模組資源。** 還原後仍會顯示模組及其設定，但模組圖片會是空白。請在新執行個體重新下載這些模組以補回圖片",
 
-    "relatedGithub": "GitHub",
-    "relatedGithubDesc": "為此專案加上 Star 以表示支持",
-    // 僅韓文使用的社群規則通知。此處維持空白，避免其他語系繼承內容並顯示該區塊。
-    "relatedFeedbackForm": "意見回饋表單",
-    "relatedFeedbackFormDesc": "回報問題或提供建議",
-    "relatedContactEmail": "聯絡方式",
-    "relatedContactEmailDesc": "直接寄送電子郵件給開發者",
-    "relatedArcaLive": "ArcaLive 頻道",
-    "relatedArcaLiveDesc": "在 AI 聊天頻道與其他使用者交流",
-
     "selectBotHint": "選擇角色以開始對話",
     "recentChatsTitle": "最近對話",
     "noRecentChatsDesc": "目前沒有對話",

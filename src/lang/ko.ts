@@ -2784,15 +2784,6 @@ export const languageKorean = {
   backupSettingsOnlyModuleAssetsSkipped:
     "설정 백업을 저장했습니다.\n\n**모듈 에셋은 담기지 않았습니다.** 복원한 인스턴스에서 모듈 목록과 설정은 그대로 보이지만 이미지는 비어 있습니다. 해당 모듈을 다시 받으면 채워집니다.",
 
-  relatedGithub: "GitHub",
-  relatedGithubDesc: "Star를 눌러 프로젝트를 응원해주세요.",
-  relatedFeedbackForm: "의견 보내기",
-  relatedFeedbackFormDesc: "이슈 제보 및 의견을 보내주세요.",
-  relatedContactEmail: "개발자 이메일",
-  relatedContactEmailDesc: "개발자에게 직접 메일을 보낼 수 있어요.",
-  relatedArcaLive: "아카라이브 채널",
-  relatedArcaLiveDesc: "AI 채팅 채널에서 다른 사용자와 이야기를 나눠보세요.",
-
   selectBotHint: "채팅을 시작할 봇을 선택하세요",
   recentChatsTitle: "최근 대화",
   noRecentChatsDesc: "아직 대화한 봇이 없어요",
